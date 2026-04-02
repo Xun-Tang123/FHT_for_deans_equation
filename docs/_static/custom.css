@@ -1,0 +1,94 @@
+body {
+  --font-size--normal: 100%;
+  --font-size--small: 87.5%;
+  --content-padding: 4em;
+  --color-link: #0072aa;
+  --color-link--hover: #00b0e4;
+  --color-link--visited: #6363bb;
+  --color-link-underline: currentColor;
+  --color-link-underline--hover: currentColor;
+}
+
+.sidebar-brand-text {
+  font-weight: 700;
+}
+
+.article-container {
+  max-width: 820px;
+  line-height: 1.6;
+}
+
+.article-container p,
+.article-container dd,
+.article-container li,
+.article-container blockquote {
+  line-height: 1.6;
+}
+
+.article-container h1 {
+  font-size: 1.75rem;
+  margin: 0;
+  padding: 0.3em 0;
+}
+
+.article-container h2 {
+  font-size: 1.375rem;
+  margin: 0;
+  padding: 0.3em 0;
+  margin-top: 1.5em;
+}
+
+.article-container h3 {
+  font-size: 1.125rem;
+  margin: 0;
+  padding: 0.3em 0;
+  margin-top: 1.2em;
+}
+
+.article-container h4,
+.article-container h5,
+.article-container h6 {
+  font-size: 1rem;
+  margin: 0;
+  padding: 0.3em 0;
+  margin-top: 1em;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospace;
+}
+
+.article-container code {
+  font-size: 96.5%;
+}
+
+.article-container pre {
+  line-height: 1.2;
+  padding: 0.8em 1em;
+  border-radius: 3px;
+  font-size: 87.5%;
+}
+
+.article-container table {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-collapse: collapse;
+}
+
+.article-container table td,
+.article-container table th {
+  padding: 1px 8px 1px 5px;
+  border-bottom: 1px solid #aaa;
+}
+
+.article-container th {
+  text-align: left;
+  padding-right: 5px;
+}
+
+main .toctree-wrapper ul {
+  line-height: 1.5;
+}

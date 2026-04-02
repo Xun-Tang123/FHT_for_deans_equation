@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "FHT-Deans: Functional Hierarchical Tensor for Dean-Kawasaki Models"
+version: 1.0.0
+date-released: 2025-03-28
+license: MIT
+authors:
+  - family-names: "Tang"
+    given-names: "Xun"
+    affiliation: "Institute for Computational and Mathematical Engineering, Stanford University"
+  - family-names: "Ying"
+    given-names: "Lexing"
+    affiliation: "Stanford University"
+keywords:
+  - dean-kawasaki
+  - fokker-planck
+  - tensor networks
+  - functional hierarchical tensor
+  - wavelets
+  - density estimation
+  - stochastic differential equations
+abstract: >-
+  Reference implementation for solving the Fokker-Planck equation
+  of discretized Dean-Kawasaki models using functional hierarchical
+  tensors over a wavelet basis (FHT-W). The method enables efficient
+  high-dimensional density estimation and observable estimation for
+  density fluctuations of interacting particle systems.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Tang"
+      given-names: "Xun"
+    - family-names: "Ying"
+      given-names: "Lexing"
+  title: "Solving the Fokker-Planck equation of discretized Dean-Kawasaki models with functional hierarchical tensor"
+  doi: "10.48550/arXiv.2503.22816"
+  url: "https://arxiv.org/abs/2503.22816"
+  year: 2025
+  journal: "arXiv preprint arXiv:2503.22816"

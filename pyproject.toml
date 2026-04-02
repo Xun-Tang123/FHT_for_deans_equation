@@ -1,0 +1,125 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fht-deans"
+version = "1.0.0"
+description = "Functional Hierarchical Tensor methods for Dean-Kawasaki equations"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Xun Tang"},
+    {name = "Lexing Ying"}
+]
+keywords = [
+    "tensor networks",
+    "functional hierarchical tensor",
+    "Dean-Kawasaki equation",
+    "Fokker-Planck equation",
+    "density estimation",
+    "stochastic PDE",
+    "wavelet transform"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21.0",
+    "scipy>=1.7.0",
+    "opt_einsum>=3.3.0",
+    "scikit-learn>=1.0.0",
+    "matplotlib>=3.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=3.0.0",
+    "black>=22.0.0",
+    "isort>=5.10.0",
+    "flake8>=4.0.0",
+]
+notebook = [
+    "jupyter>=1.0.0",
+    "notebook>=6.4.0",
+    "ipykernel>=6.0.0",
+]
+docs = [
+    "sphinx>=9.0.0",
+    "myst-parser>=5.0.0",
+    "furo>=2025.0.0",
+    "sphinx-copybutton>=0.5.0",
+]
+all = [
+    "fht-deans[dev]",
+    "fht-deans[notebook]",
+    "fht-deans[docs]",
+    "tqdm>=4.60.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Xun-Tang123/FHT_for_deans_equation"
+"Bug Reports" = "https://github.com/Xun-Tang123/FHT_for_deans_equation/issues"
+"Paper" = "https://arxiv.org/abs/2503.22816"
+
+# CLI entry points (not yet implemented)
+# [project.scripts]
+# fht-generate-data = "fht_deans.cli:generate_data"
+# fht-run-sketching = "fht_deans.cli:run_sketching"
+# fht-generate-figures = "fht_deans.cli:generate_figures"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"fht_deans" = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
+markers = [
+    "smoke: structural doc-site smoke tests",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py39", "py310", "py311", "py312"]
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+line_length = 88
+known_first_party = ["fht_deans"]
+
+[tool.coverage.run]
+source = ["src/fht_deans"]
+branch = true
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+]

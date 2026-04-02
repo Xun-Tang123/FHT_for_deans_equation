@@ -1,0 +1,46 @@
+# FHT-Deans — agent reading route
+
+This page is a compact route for a human or LLM that needs to understand the repository quickly.
+
+The source code remains authoritative. This page is a map, not a closed-world execution packet.
+
+## Read in this order
+
+1. [About](about.md)
+2. [Architecture](architecture.md)
+3. [Binary-tree model](binary-tree-model.md)
+4. [Getting started](getting-started.md)
+5. [Reference index](reference/index.md)
+
+## If the task is arbitrary-tree migration
+
+Read these sources next:
+
+1. [P0001 design](development/phases/P0001/design.md)
+2. `src/fht_deans/tensors/wavelet_fht.py`
+3. `src/fht_deans/core/tree.py`
+4. `src/fht_deans/algorithms/wavelet_fht_sketch.py`
+5. `src/fht_deans/algorithms/wavelet_fht_interpolation.py`
+6. `src/fht_deans/wavelets/haar.py`
+7. `tests/test_core.py`
+8. `tests/test_wavelet_fht.py`
+9. `tests/test_integration.py`
+
+## Questions this site answers quickly
+
+- What does the repo do?
+- What is the main numerical pipeline?
+- Where are the tree assumptions encoded?
+- Which modules matter most for migration?
+- Which tests pin current behavior?
+
+## Questions that still require source reading
+
+- The exact contraction formulas in `WaveletFHT`
+- The sketching neighborhood details
+- The precise rank-dictionary conventions used by constructors
+- The extent to which the dyadic Haar structure should be generalized together with the tree structure
+
+## Next
+
+Use [P0001 design](development/phases/P0001/design.md) for the current migration packet, or [Reference: Python API](reference/python-api.rst) for the module surfaces.
